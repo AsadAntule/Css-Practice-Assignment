@@ -1,0 +1,176 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+
+.task {
+    border: 2px solid black;
+    margin-bottom: 30px;
+}
+
+
+
+.t1 {
+    padding: 20px;
+}
+
+
+.t2 {
+    margin: 40px;
+    background: red;
+}
+
+
+.t3-padding {
+    padding: 30px;
+    background: lightgreen;
+}
+
+.t3-margin {
+    margin: 30px;
+    background: lightgreen;
+}
+
+
+.t4 {
+    padding: 10px 50px 30px 70px;
+    margin: 60px 20px;
+}
+
+
+.t5 {
+    padding: -20px;
+    margin: -20px;
+}
+
+
+.t6-box1 {
+    margin-bottom: 50px;
+    background: pink;
+}
+
+.t6-box2 {
+    margin-top: 30px;
+    background: lightcoral;
+}
+
+
+.t7-block {
+    padding: 20px;
+    margin: 20px;
+    border: 2px solid black;
+}
+
+.t7-inline {
+    padding: 20px;
+    margin: 20px;
+    border: 2px solid black;
+    display: inline-block;
+}
+
+
+.flex {
+    display: flex;
+    border: 2px dashed black;
+    padding: 10px;
+    margin-bottom: 30px;
+}
+
+.flex div {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+
+.t10 {
+    gap: 20px;
+}
+
+
+.t11 {
+    flex-direction: column;
+}
+
+
+.t12 {
+    justify-content: space-between;
+}
+
+
+.t13 {
+    align-items: center;
+}
+
+.p1 {
+    padding: 10px;
+}
+
+.p2 {
+    padding: 40px;
+}
+
+
+.auto {
+    margin-left: auto;
+}
+
+
+.t15 {
+    padding: 12px 24px;
+    margin: 20px;
+}
+
+
+.cards {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    border: 1px solid black;
+    padding: 20px;
+    width: 200px;
+}
+
+
+.illusion {
+    width: 150px;
+    height: 100px;
+    border: 2px solid black;
+    display: inline-block;
+}
+
+.padding-box {
+    padding: 30px;
+}
+
+.margin-box {
+    margin: 30px;
+}
+
+
+.t18-container {
+    width: 200px;
+    border: 2px solid red;
+}
+
+.t18-item {
+    width: 150px;
+    padding: 40px;
+    box-sizing: border-box;
+    border: 1px solid black;
+}
+
+.t19-container {
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px dashed blue;
+}
+
+.t19-item {
+    padding: 20px;
+    border: 1px solid black;
+}
